@@ -8,7 +8,7 @@ require (
 	github.com/go-playground/validator/v10 v10.15.0
 	github.com/golang-jwt/jwt/v5 v5.2.1
 	github.com/google/uuid v1.6.0
-	github.com/jackc/pgx/v5 v5.5.4
+	github.com/jackc/pgx/v5 v5.13.0
 	github.com/redis/go-redis/v9 v9.5.1
 	github.com/nats-io/nats.go v1.37.0
 	github.com/go-chi/chi/v5 v5.1.0
