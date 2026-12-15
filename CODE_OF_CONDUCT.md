@@ -1,25 +1,13 @@
 # Code of Conduct
 
-This project adopts the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
+## Contributor Covenant
 
-## Our pledge
-We pledge to make participation in gameforge a harassment-free experience for everyone, regardless of age, body size,
-visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience,
-education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+We pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
-## Our standards
-Positive behaviour: empathy and kindness, respect for differing opinions, giving and gracefully accepting constructive
-feedback, taking responsibility and apologising for mistakes, focusing on what is best for the community.
+We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
-Unacceptable behaviour: sexualised language or imagery, trolling, insulting or derogatory comments, personal or political
-attacks, public or private harassment, publishing others' private information without explicit permission, and any other
-conduct which could reasonably be considered inappropriate in a professional setting.
+This Code of Conduct applies both within project spaces and in public spaces when an individual is representing the project or its community.
 
-## Enforcement
-Report incidents privately to the maintainer through the contact listed in [SUPPORT.md](SUPPORT.md). All complaints are
-reviewed promptly and fairly, and the reporter's privacy is respected. Maintainers may remove, edit or reject
-contributions and may ban contributors who violate this code, following the Covenant's enforcement guidelines
-(correction, warning, temporary ban, permanent ban).
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by contacting the project team at rasimaqayev@gmail.com. All complaints will be reviewed and investigated and will result in a response that is deemed necessary and appropriate to the circumstances. The project team is obligated to maintain confidentiality with regard to the reporter of an incident.
 
-## Attribution
-Adapted from the Contributor Covenant 2.1, https://www.contributor-covenant.org.
+This Code of Conduct is adapted from the Contributor Covenant, version 2.1, available at https://www.contributor-covenant.org/version/2/1/code_of_conduct.html
