@@ -22,6 +22,8 @@ FROM gcr.io/distroless/static-debian12:nonroot AS runtime
 COPY --from=build /server /server
 COPY --from=build /worker /worker
 COPY --from=build /scheduler /scheduler
+# The distroless :nonroot base already runs as uid 65532; say so explicitly (Trivy DS-0002).
+USER nonroot:nonroot
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 CMD ["/server", "healthz"] || exit 1
 ENTRYPOINT ["/server"]
