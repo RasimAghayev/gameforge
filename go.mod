@@ -12,7 +12,7 @@ require (
 	github.com/redis/go-redis/v9 v9.5.1
 	github.com/nats-io/nats.go v1.37.0
 	github.com/go-chi/chi/v5 v5.1.0
-	go.mongodb.org/mongo-driver v1.14.0
+	go.mongodb.org/mongo-driver v1.17.10
 	golang.org/x/crypto v0.21.0
 )
 
